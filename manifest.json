@@ -1,0 +1,8 @@
+{
+  "name": "VideFrigo",
+  "description": "Recettes anti-gaspi generees par IA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1017",
+  "theme_color": "#0CC870"
+}
